@@ -1,3 +1,4 @@
+
 # Python
 __pycache__/
 *.py[cod]
@@ -27,7 +28,7 @@ pip-delete-this-directory.txt
 venv/
 ENV/
 env/
-.venv
+.venv/
 
 # IDE
 .vscode/
@@ -37,7 +38,7 @@ env/
 *~
 .DS_Store
 
-# Environment
+# Environment files
 .env
 .env.local
 .env.*.local
@@ -54,11 +55,10 @@ deeref.db-wal
 *.log
 logs/
 
-# Node
+# Node (Frontend)
 node_modules/
+frontend/dist/
 package-lock.json
-dist/
-build/
 
 # OS
 .DS_Store
@@ -69,7 +69,7 @@ Thumbs.db
 htmlcov/
 .pytest_cache/
 
-# Build
+# Build artifacts
 *.whl
 *.tar.gz
 
